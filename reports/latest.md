@@ -1,204 +1,204 @@
-# Veille scientifique Mau Plan — semaine du 2026-12-25
+# Veille scientifique Mau Plan — semaine du 2027-01-01
 
-Fenêtre : 2026-12-04 → 2026-12-25 (déjà signalés exclus).
+Fenêtre : 2026-12-11 → 2027-01-01 (déjà signalés exclus).
 
-**État des sources :** OpenAlex S1 : ÉCHEC (401 Client Error: Unauthorized for url: https://api.openalex.org/works?filter=institutions.country_code%3Adz%7Cao%7Cbj%7Cbw%7Cbf%7Cbi%7Ccv%7Ccm%7Ccf%7Ctd%7Ckm%7Ccg%7Ccd%7Cci%7Cdj%7Ceg%7Cgq%7Cer%7Csz%7Cet%7Cga%7Cgm%7Cgh%7Cgn%7Cgw%7Cke%7Cls%7Clr%7Cly%7Cmg%7Cmw%7Cml%7Cmr%7Cmu%7Cma%7Cmz%7Cna%7Cne%7Cng%7Crw%7Cst%7Csn%7Csc%7Csl%7Cso%7Cza%7Css%7Csd%7Ctz%7Ctg%7Ctn%7Cug%7Czm%7Czw%2Cfrom_publication_date%3A2026-12-04%2Cto_publication_date%3A2026-12-25%2Ctype%3Aarticle%7Creview%7Cpreprint&per-page=200&cursor=Ils5NS4wLCAxLCAnaHR0cHM6Ly9vcGVuYWxleC5vcmcvVzcyMDQyNTAyMzgnXSI%3D&select=id%2Cdoi%2Ctitle%2Cpublication_date%2Ctype%2Copen_access%2Cbest_oa_location%2Cprimary_location%2Cauthorships%2Cprimary_topic%2Cabstract_inverted_index&mailto=kadymauryne%40gmail.com) ; PubMed : 3906 reçus, 3906 ajoutés ; AfricArXiv : 0 reçus, 0 ajoutés ; OpenAlex S2 : 148 retenus, 1/15 requêtes réussies ; Exclus : 17 (éditeurs écartés, annexes, doublons)
+**État des sources :** OpenAlex S1 : ÉCHEC (401 Client Error: Unauthorized for url: https://api.openalex.org/works?filter=institutions.country_code%3Adz%7Cao%7Cbj%7Cbw%7Cbf%7Cbi%7Ccv%7Ccm%7Ccf%7Ctd%7Ckm%7Ccg%7Ccd%7Cci%7Cdj%7Ceg%7Cgq%7Cer%7Csz%7Cet%7Cga%7Cgm%7Cgh%7Cgn%7Cgw%7Cke%7Cls%7Clr%7Cly%7Cmg%7Cmw%7Cml%7Cmr%7Cmu%7Cma%7Cmz%7Cna%7Cne%7Cng%7Crw%7Cst%7Csn%7Csc%7Csl%7Cso%7Cza%7Css%7Csd%7Ctz%7Ctg%7Ctn%7Cug%7Czm%7Czw%2Cfrom_publication_date%3A2026-12-11%2Cto_publication_date%3A2027-01-01%2Ctype%3Aarticle%7Creview%7Cpreprint&per-page=200&cursor=Ils5NC4wLCAxLCAnaHR0cHM6Ly9vcGVuYWxleC5vcmcvVzcxMzg5Njg2OTcnXSAgIyBsZWFuIGZvbGRlZCI%3D&select=id%2Cdoi%2Ctitle%2Cpublication_date%2Ctype%2Copen_access%2Cbest_oa_location%2Cprimary_location%2Cauthorships%2Cprimary_topic%2Cabstract_inverted_index&mailto=kadymauryne%40gmail.com) ; PubMed : 3375 reçus, 3375 ajoutés ; AfricArXiv : 0 reçus, 0 ajoutés ; OpenAlex S2 : 218 retenus, 2/15 requêtes réussies ; Exclus : 15 (éditeurs écartés, annexes, doublons)
 
-**Volumes :** section 1 = 951 nouveaux travaux ; section 2 = 97.
+**Volumes :** section 1 = 802 nouveaux travaux ; section 2 = 89.
 
 ## Section 1 — Auteurs affiliés en Afrique
 
-### 🌿 Environnement & Eau — 15 affichés sur 28
+### 🌿 Environnement & Eau — 15 affichés sur 30
 
-- **Evaluating Heavy Metal Bioaccumulation and Histopathological Alterations in Genetically Identified Tilapia Species from Burullus Lake and the Nile River, Egypt.**
-  Biological trace element research, 2026-12-22 | article | affiliation africaine (détail non fourni)
-  El-Tabakh MAM, Tolba M, Elmasry HA et al. | score 9 | [DOI](https://doi.org/10.1007/s12011-026-05419-5)
-- **Fractal fragmentation kinetics and information-theoretic relative weathering assessment of microplastics in a river-coast continuum (Sebou Estuary, Morocco).**
-  Marine pollution bulletin, 2026-12-18 | article | affiliation africaine (détail non fourni)
-  Haddout S, Ptak M, Ljubenkov I et al. | score 6 | [DOI](https://doi.org/10.1016/j.marpolbul.2026.120737)
-- **From Market Stalls to Medicine: An Ethnobotanical Survey of Medicinal Plants Marketed for Cancer Management by Herbal Vendors in Ilorin Metropolis, Nigeria.**
-  Rwanda journal of medicine and health sciences, 2026-11-30 | article | affiliation africaine (détail non fourni)
-  Suleiman IE, Ayelagbe OG, Adeyemo RO et al. | score 6 | [DOI](https://doi.org/10.4314/rjmhs.v9i3.9)
-- **Heavy metal contamination in agricultural soils under different farming practices: a human health risk assessment.**
-  Journal of environmental science and health. Part. B, Pesticides, food contaminants, and agricultural wastes, 2026-12-22 | article | affiliation africaine (détail non fourni)
-  Medjmadj A, Sahli L, Gana M | score 6 | [DOI](https://doi.org/10.1080/03601234.2026.2780169)
-- **Medicinal plants used for snakebite and scorpion sting management in Sudan, North Africa: a systematic review, quantitative ethnobotanical analysis, and pharmacological synthesis.**
-  Frontiers in pharmacology, 2026-12-07 | article | affiliation africaine (détail non fourni)
-  Baleela RMH, Muddathir AM, Konozy EHE et al. | score 6 | [DOI](https://doi.org/10.3389/fphar.2026.1887444)
-- **Application of indigenous research methodologies on climate change effects and food security studies in Africa: a scoping review.**
-  Frontiers in research metrics and analytics, 2026-12-09 | revue de littérature | affiliation africaine (détail non fourni)
-  Ngcamu BS | score 4 | [DOI](https://doi.org/10.3389/frma.2026.2003855)
-- **Exposure to Environmental Heavy Metals and Eco Health Risks in Liberia and Sierra Leone: a Systematic Review.**
-  Biological trace element research, 2026-12-18 | revue de littérature | affiliation africaine (détail non fourni)
-  Abdulai PM, Offor CC, Tengbeh AS et al. | score 4 | [DOI](https://doi.org/10.1007/s12011-026-05468-w)
-- **The multifaced of genus Calotropis: integrating phytochemistry, traditional medicine, pharmacological activities, ecological resilience, and toxicity for modern drug discovery.**
-  Frontiers in pharmacology, 2026-11-30 | revue de littérature | affiliation africaine (détail non fourni)
-  Mohammed HA, Ismail A, Ismail M et al. | score 4 | [DOI](https://doi.org/10.3389/fphar.2026.1935063)
-- **West African food-wrapping leaves: Ethnobotany, phytochemistry, therapeutic potential, and conservation.**
-  Journal of ethnopharmacology, 2026-12-19 | revue de littérature | affiliation africaine (détail non fourni)
-  Adelola RB, Ogbe AA, Fajinmi OO et al. | score 4 | [DOI](https://doi.org/10.1016/j.jep.2026.122828)
-- **Arbuscular mycorrhizal symbiosis restricts arsenic accumulation and enhances oxidative stress tolerance in pea (Pisum sativum L.).**
-  BMC plant biology, 2026-12-16 | article | affiliation africaine (détail non fourni)
-  Metwally RA, Gahin H, Abdelhameed RE | score 3 | [DOI](https://doi.org/10.1186/s12870-026-10254-w)
-- **Beyond Knowing What Works: Implementation Science for Climate Change.**
-  Annals of global health, 2026-12-17 | article | affiliation africaine (détail non fourni)
-  Irie WC, Kilungo AP, Mohamed H et al. | score 3 | [DOI](https://doi.org/10.5334/aogh.5640)
-- **Cadmium exposure and male reproductive health: a systematic review of mechanisms and reproductive outcomes (2020-2026).**
-  BMC pharmacology & toxicology, 2026-10-03 | article | affiliation africaine (détail non fourni)
-  Alade DD, Arogundade AB, Ismahil AA et al. | score 3 | [DOI](https://doi.org/10.1186/s40360-026-01248-3)
-- **Character displacement in a sympatric pair of cichlid fishes from Lake Malawi/Nyasa.**
-  Biology letters, 2026-12-01 | article | affiliation africaine (détail non fourni)
-  Pauers MJ, Phiri TB, Gabagambi NP et al. | score 3 | [DOI](https://doi.org/10.1098/rsbl.2026.0540)
-- **Chromosome-level genome assembly of Helichrysum odoratissimum, a medicinal plant from Southern Africa.**
-  Scientific data, 2026-09-11 | article | affiliation africaine (détail non fourni)
-  van Coller A, Cole VI, Muzemil S et al. | score 3 | [DOI](https://doi.org/10.1038/s41597-026-08286-w)
-- **Climate Change and Malaria Transmission in Cameroon: Ten-Model CMIP6 Projections, VECTRI Simulations and a Regional Evaluation Against Routine and Survey Data.**
-  Tropical medicine and infectious disease, 2026-12-18 | article | affiliation africaine (détail non fourni)
-  Diouf I, Ngangue Siewe IN, Eloundou Ombede DR et al. | score 3 | [DOI](https://doi.org/10.3390/tropicalmed11120380)
+- **Interlinkages between climate change, climate variability, and land use/land cover dynamics in the Mount Kenya water tower: Implications for ecosystem resilience.**
+  PloS one, 2026-12-29 | article | affiliation africaine (détail non fourni)
+  Sang CC | score 12 | [DOI](https://doi.org/10.1371/journal.pone.0364570)
+- **Multi-mycotoxin challenge in food: A PRISMA review examining its prevalence, recent mechanisms of toxicity, contamination pathways, climate change-related risks, and cutting-edge control strategies.**
+  Food chemistry, 2026-12-23 | revue de littérature | affiliation africaine (détail non fourni)
+  Ngolong Ngea GL, Yang Q, Verheecke-Vaessen C et al. | score 10 | [DOI](https://doi.org/10.1016/j.foodchem.2026.152821)
+- **Indoor Air Pollution and Self-Reported Health Problems Among Woodworkers in Jimma City, Ethiopia.**
+  Environmental health insights, 2026-12-18 | article | affiliation africaine (détail non fourni)
+  Geleta EG, Geleta DH, Waktola MD et al. | score 6 | [DOI](https://doi.org/10.1177/11786302261519996)
+- **River-to-estuary dynamics of potentially toxic elements in the Meghna River-Estuary: Contamination characteristics and ecological implications.**
+  Marine pollution bulletin, 2026-12-28 | article | affiliation africaine (détail non fourni)
+  Habibullah-Al-Mamun M, Islam S, Alfarraj SA et al. | score 6 | [DOI](https://doi.org/10.1016/j.marpolbul.2026.120752)
+- **Route-dependent toxicity of polyethylene terephthalate and polystyrene microplastics on Oreochromis niloticus.**
+  Journal of fish biology, 2026-12-29 | article | affiliation africaine (détail non fourni)
+  Hamed A, Badran SR | score 6 | [DOI](https://doi.org/10.1111/jfb.70776)
+- **Global Evidence on Drought Exposure and Suicide-Related Outcomes: A Systematic Review of Epidemiological Studies.**
+  Environmental research, 2026-12-28 | revue de littérature | affiliation africaine (détail non fourni)
+  Belachew A, Han A, Hanigan I | score 4 | [DOI](https://doi.org/10.1016/j.envres.2026.126488)
+- **The microbial-hormone-redox axis: a mechanistic framework for beneficial plant‒microbe interactions under drought stress.**
+  Plant signaling & behavior, 2027-12-31 | revue de littérature | affiliation africaine (détail non fourni)
+  Masood N, Abbas S, Tabassum N et al. | score 4 | [DOI](https://doi.org/10.1080/15592324.2026.2773303)
+- **A comparative biochemical, phytochemical and mineral analysis of Marula (Sclerocarya birrea subsp. caffra) and mango (Mangifera indica L.) fruit peels and their implications for human health and nutrition.**
+  Frontiers in nutrition, 2026-12-16 | article | affiliation africaine (détail non fourni)
+  Moreroa M, Marokane-Radebe CK, Maluleke MK | score 3 | [DOI](https://doi.org/10.3389/fnut.2026.1991588)
+- **A multi-event sentinel-1 SAR method for independent validation of flood susceptibility maps.**
+  MethodsX, 2026-12-10 | article | affiliation africaine (détail non fourni)
+  Ouattara B, Danumah JH, Bachir SM et al. | score 3 | [DOI](https://doi.org/10.1016/j.mex.2026.104309)
+- **Bacterial contamination of eyeglasses among university students: A neglected reservoir of microbes.**
+  Journal of family medicine and primary care, 2026-10-01 | article | affiliation africaine (détail non fourni)
+  Alibrahim A, Ghazy AA, Altaymani SA et al. | score 3 | [DOI](https://doi.org/10.4103/jfmpc.jfmpc_1069_26)
+- **Can combinations of non-microbial and microbial-based biostimulants improve growth and phytostabilization potential of Brassica juncea in lead contaminated soil?**
+  International journal of phytoremediation, 2026-12-29 | article | affiliation africaine (détail non fourni)
+  Stirk WA, Arthur GD, Davies TC et al. | score 3 | [DOI](https://doi.org/10.1080/15226514.2026.2781322)
+- **Challenges and pathways for African biodiversity conservation.**
+  National science review, 2026-12-01 | article | affiliation africaine (détail non fourni)
+  Liao Z, Fan H, Wang S et al. | score 3 | [DOI](https://doi.org/10.1093/nsr/nwag742)
+- **Children's exposure to toxic hydrocarbons in street food environments: a settled-dust-based assessment of n-alkane contamination linked to cooker emissions in Nigerian urban centers.**
+  Inhalation toxicology, 2026-12-30 | article | affiliation africaine (détail non fourni)
+  Ediagbonya TF, Akinnawo SO, Ashikodi MO et al. | score 3 | [DOI](https://doi.org/10.1080/08958378.2026.2778690)
+- **Co-extraction of Ficus carica and Olea oleaster Leaves Enhances Phytochemical Recovery and In Vitro Bioactivity.**
+  Chemistry & biodiversity, 2027-01-01 | article | affiliation africaine (détail non fourni)
+  Mansour A, Yahla I, Bentaiba K et al. | score 3 | [DOI](https://doi.org/10.1002/cbdv.72083)
+- **Effectiveness of a Breast Health Promotion Intervention on Knowledge, Attitudes, and Breast Cancer Screening Practices Among Catholic Nuns in the Lake Zone, Tanzania: A Pre-Post Quasi-Experimental Study.**
+  International journal of breast cancer, 2026-12-28 | article | affiliation africaine (détail non fourni)
+  Marandu G, Sabuni PA, Laisser R et al. | score 3 | [DOI](https://doi.org/10.1155/ijbc/1728956)
 
-### 🩺 Santé au travail & santé des femmes — 15 affichés sur 41
+### 🩺 Santé au travail & santé des femmes — 15 affichés sur 30
 
-- **Exploratory Clustering of Influenza Vaccination Beliefs Among Tunisian Healthcare Workers.**
-  Vaccines, 2026-11-30 | article | affiliation africaine (détail non fourni)
-  Fitouri S, Letaief H, Dhaouadi S et al. | score 6 | [DOI](https://doi.org/10.3390/vaccines14121046)
-- **Future of artificial intelligence in healthcare: Knowledge, attitudes, and acceptance by healthcare workers in Ghana- A quantitative cross-sectional case study.**
-  Digital health, 2026-11-02 | article | affiliation africaine (détail non fourni)
-  Yarney L, Tanoa Yelbert JM, Kofi Agboh HN et al. | score 6 | [DOI](https://doi.org/10.1177/20552076261502908)
-- **Intestinal Obstruction Secondary to Necrotic Subserosal Uterine Fibroids: A Case Report of a Rare Surgical Emergency in a Young Woman.**
-  Case reports in obstetrics and gynecology, 2026-12-18 | article | affiliation africaine (détail non fourni)
-  Ngman-Wara GM, Sunkari JM, Atta-Ullahi AH et al. | score 6 | [DOI](https://doi.org/10.1155/crog/9521093)
-- **Parents' and Community Health Workers' Knowledge, Perceptions and Beliefs about the Need for Congenital Heart Defect Screening in Children with Down Syndrome in Rwanda: A Qualitative Study.**
-  Rwanda journal of medicine and health sciences, 2026-11-30 | article | affiliation africaine (détail non fourni)
-  Bagweneza V, Uwimana P, Mutesa L et al. | score 6 | [DOI](https://doi.org/10.4314/rjmhs.v9i3.3)
-- **Predictors and Extent of Human Immunodeficiency Virus (HIV)-Related Stigma Among Healthcare Workers in Surgical Settings in Khartoum, Sudan.**
-  Cureus, 2026-11-18 | article | affiliation africaine (détail non fourni)
-  Mohammed N, Mohamed L, Ahmed O et al. | score 6 | [DOI](https://doi.org/10.7759/cureus.119899)
-- **Women's knowledge, attitudes, and practices regarding uterine fibroids in sub-Saharan Africa- a systematic review protocol.**
-  F1000Research, 2026-11-10 | article | affiliation africaine (détail non fourni)
-  Mahamba A, Musarurwa HT, Mnyaka-Dawethe P et al. | score 6 | [DOI](https://doi.org/10.12688/f1000research.191611.1)
-- **Adherence to cervical cancer follow-up screening and lesion recurrence in sub-Saharan Africa: a systematic review and meta-analysis.**
-  Journal of health, population, and nutrition, 2026-10-05 | revue de littérature | affiliation africaine (détail non fourni)
-  Tarefa YA, Bekele D, Vahabi M | score 4 | [DOI](https://doi.org/10.1186/s41043-026-01471-y)
-- **Bispecific T-cell engagers in triple-negative breast cancer: From target discovery to clinical translation.**
-  Biomedicine & pharmacotherapy = Biomedecine & pharmacotherapie, 2026-12-24 | revue de littérature | affiliation africaine (détail non fourni)
-  Ouissam AJ | score 4 | [DOI](https://doi.org/10.1016/j.biopha.2026.120142)
-- **Digital assessment tools for the assessment of post-stroke cognitive impairment and post-stroke dementia: A scoping review.**
-  Digital health, 2026-10-28 | revue de littérature | affiliation africaine (détail non fourni)
-  Teshome AA, Dale R, Bliss E et al. | score 4 | [DOI](https://doi.org/10.1177/20552076261500674)
-- **Engineered nanozymes catalyze antitumor immunity in breast cancer.**
-  Discover nano, 2026-12-22 | revue de littérature | affiliation africaine (détail non fourni)
-  Khafaga DSR, Ahmed FA, Mosbah AE et al. | score 4 | [DOI](https://doi.org/10.1186/s11671-026-05102-7)
-- **Expert recommendations on treatment sequencing strategies for hormone receptor-positive, human epidermal growth factor receptor 2-negative metastatic breast cancer for non-European and non-US regions.**
-  Breast (Edinburgh, Scotland), 2026-12-16 | revue de littérature | affiliation africaine (détail non fourni)
-  Barrios CH, Abdelaziz AH, Lin CH et al. | score 4 | [DOI](https://doi.org/10.1016/j.breast.2026.104983)
-- **Exploring Awareness, Prevalence and Healthy Lifestyle Behaviours for the Prevention of Hypertension in Low- and Middle-Income Countries: A Scoping Review.**
-  International journal of hypertension, 2026-12-23 | revue de littérature | affiliation africaine (détail non fourni)
-  Namuguzi M, Probyn J, Higginbotham K et al. | score 4 | [DOI](https://doi.org/10.1155/ijhy/8515693)
-- **Innovative therapeutic frontiers in breast cancer: enhancing survival outcomes and patient-centered quality of life.**
-  Frontiers in oncology, 2026-12-09 | revue de littérature | affiliation africaine (détail non fourni)
-  Obeagu EI | score 4 | [DOI](https://doi.org/10.3389/fonc.2026.1918284)
-- **Who and what is shaping our assessment practice? A critical scoping review of assessment in Occupational Therapy education.**
-  Advances in health sciences education : theory and practice, 2026-12-19 | revue de littérature | affiliation africaine (détail non fourni)
-  Hannington M, Cassim F, Gretschel P et al. | score 4 | [DOI](https://doi.org/10.1007/s10459-026-10607-y)
-- **Assessment of Knowledge and Attitudes Toward HPV, Cervical Cancer, and Vaccination Barriers Among Undergraduates in Ghana: A Cross-Sectional Study.**
-  Health science reports, 2026-12-22 | article | affiliation africaine (détail non fourni)
-  Erzuah IA, Abdulrahman B, Quarshie EK et al. | score 3 | [DOI](https://doi.org/10.1002/hsr2.73697)
+- **Burnout, anxiety, and depression among primary healthcare workers providing HIV Care in Umlazi, South Africa.**
+  Frontiers in public health, 2026-12-11 | article | affiliation africaine (détail non fourni)
+  Gumede TS, Taderera BH | score 9 | [DOI](https://doi.org/10.3389/fpubh.2026.1928892)
+- **BCG Vaccination and COVID-19 Risk: An Updated Systematic Review and Meta-Analysis Among Adult Healthcare Workers and the General Population.**
+  Health science reports, 2026-12-23 | revue de littérature | affiliation africaine (détail non fourni)
+  Moubarak ES, Elmozugi T, Elgendy MS et al. | score 7 | [DOI](https://doi.org/10.1002/hsr2.73675)
+- **Occupational ergonomic risk factors and postural exposure during manual material handling in fertilizer manufacturing.**
+  Work (Reading, Mass.), 2026-12-30 | article | affiliation africaine (détail non fourni)
+  Iribom STA, Okafor UAC | score 6 | [DOI](https://doi.org/10.1177/10519815261518572)
+- **Artificial intelligence-enabled liquid biopsy in breast cancer: from early detection to disease monitoring.**
+  Frontiers in oncology, 2026-12-14 | revue de littérature | affiliation africaine (détail non fourni)
+  Amuji DN, Olafusi CO, Chinedu SN et al. | score 4 | [DOI](https://doi.org/10.3389/fonc.2026.2013956)
+- **Botulinum toxin and instrumented gait outcomes after stroke: an updated systematic review.**
+  Gait & posture, 2026-12-29 | revue de littérature | affiliation africaine (détail non fourni)
+  Mdarbi S, Zahir K, Boutalja H et al. | score 4 | [DOI](https://doi.org/10.1016/j.gaitpost.2026.110745)
+- **Tenecteplase plus endovascular thrombectomy versus thrombectomy alone in large-vessel occlusion acute ischemic stroke: a meta-analysis of randomized controlled trials.**
+  Neurological research, 2026-12-28 | revue de littérature | affiliation africaine (détail non fourni)
+  Fayez Abbas O, Haddad R, Hamdy R et al. | score 4 | [DOI](https://doi.org/10.1080/01616412.2026.2781351)
+- **Tenecteplase versus alteplase within 4.5 hours before thrombectomy for ischemic stroke patients with large-vessel occlusion: a meta-analysis of randomized controlled trials.**
+  The International journal of neuroscience, 2026-12-31 | revue de littérature | affiliation africaine (détail non fourni)
+  Abbas OF, Almarfadi A, Aljalawy F et al. | score 4 | [DOI](https://doi.org/10.1080/00207454.2026.2785773)
+- **Advancing Musculoskeletal Care: Integrating Therapeutic and Nontherapeutic Strategies.**
+  Annals of African medicine, 2026-12-23 | article | affiliation africaine (détail non fourni)
+  Beeharry KD, Mohun I, Nagendra L et al. | score 3 | [DOI](https://doi.org/10.4103/aam.aam_824_26)
+- **Aridanin from Tetrapleura tetraptera (Schumach. & Thonn) Taub. (Fabaceae) inhibits breast cancer growth and anxiety-like behavior: in vitro and in vivo evidence.**
+  Frontiers in pharmacology, 2026-12-16 | article | affiliation africaine (détail non fourni)
+  Fomat BHP, Kamdem MHK, Djiogue S et al. | score 3 | [DOI](https://doi.org/10.3389/fphar.2026.1959792)
+- **Attitudes and associated factors among female sex workers towards the use of HIV self-testing in Northwest Ethiopia: A cross-sectional study.**
+  African journal of AIDS research : AJAR, 2026-12-01 | article | affiliation africaine (détail non fourni)
+  Getnet MT | score 3 | [DOI](https://doi.org/10.2989/16085906.2026.2771919)
+- **Barriers and Facilitators of Adequate Complementary Feeding for Children Aged 6-23 months in Southern Ethiopia: A Phenomenological Study of Mothers and Health Extension Workers.**
+  Journal of nutrition and metabolism, 2026-12-28 | article | affiliation africaine (détail non fourni)
+  Worsa KT, Agegnehu Y, Birhanu M et al. | score 3 | [DOI](https://doi.org/10.1155/jnme/3869786)
+- **Cervical Cancer Survival in Egypt: Statistical Analysis and Machine Learning Models With Cross-Population Validation.**
+  Cancer medicine, 2027-01-01 | article | affiliation africaine (détail non fourni)
+  Dweep M, Soliman MM, Elhusseiny K et al. | score 3 | [DOI](https://doi.org/10.1002/cam4.72609)
+- **Cognitive screening after stroke: a global survey of clinical practice, timing and barriers across high- and low/middle-income countries.**
+  International journal of stroke : official journal of the International Stroke Society, 2026-12-30 | article | affiliation africaine (détail non fourni)
+  Tan JK, De Sousa I, Ip BY et al. | score 3 | [DOI](https://doi.org/10.1177/17474930261523684)
+- **Comparison of magnetic resonance imaging- and computed tomography-based target delineation in image-guided brachytherapy for cervical cancer: a systematic review and meta-analysis.**
+  Frontiers in oncology, 2026-12-11 | article | affiliation africaine (détail non fourni)
+  Alswaiti Y, Alhayek B, Abo Matar S et al. | score 3 | [DOI](https://doi.org/10.3389/fonc.2026.1950157)
+- **Correction: The silent risk: cardiometabolic burden and etiology of young stroke in a South Asian migrant cohort, United Arab Emirates.**
+  Frontiers in neurology, 2026-12-14 | article | affiliation africaine (détail non fourni)
+  AlOmar M, AlOmar B, Alsalehi L et al. | score 3 | [DOI](https://doi.org/10.3389/fneur.2026.2053568)
 
-### 🌾 Alimentation & Sécurité — 15 affichés sur 40
+### 🌾 Alimentation & Sécurité — 15 affichés sur 27
 
-- **Mycotoxin Occurrence and the Influence of Fermentation and Storage Practices in Traditional Nigerian Fermented Foods: A Systematic Review.**
-  F1000Research, 2026-12-16 | article | affiliation africaine (détail non fourni)
-  Odusoga OO, Ogunyemi MO, Ogunnusi TA et al. | score 9 | [DOI](https://doi.org/10.12688/f1000research.179711.3)
-- **Nutrition knowledge, attitudes, dietary practices and campus food environment as predictors of nutritional status among Nigerian university students.**
-  BMC nutrition, 2026-10-05 | article | affiliation africaine (détail non fourni)
-  Okpala LC, Onyeji GN, Okpalanma EF et al. | score 9 | [DOI](https://doi.org/10.1186/s40795-026-01506-x)
-- **Depression Among Mothers of Children With Malnutrition in Africa: A Systematic Review and Meta-Analysis.**
-  Health science reports, 2026-12-22 | revue de littérature | affiliation africaine (détail non fourni)
-  Temesgen K, Seid E, Tesfaye B et al. | score 7 | [DOI](https://doi.org/10.1002/hsr2.73684)
-- **Impact of pre-existing and in-hospital malnutrition on mortality and clinical outcomes in pediatric burn patients in sub-Saharan Africa: a systematic review.**
-  Burns : journal of the International Society for Burn Injuries, 2026-12-07 | revue de littérature | affiliation africaine (détail non fourni)
-  Tamala JS, Bwambale CL, Mukiibi E et al. | score 7 | [DOI](https://doi.org/10.1016/j.burns.2026.108314)
-- **Beyond Clinical Recovery: Perspectives on Recurrent Severe Acute Malnutrition in High-Burden Settings of Oromia, Ethiopia.**
-  Maternal & child nutrition, 2026-10-01 | article | affiliation africaine (détail non fourni)
-  Zerfu T, Abebe M, Nigusse M et al. | score 6 | [DOI](https://doi.org/10.1111/mcn.70298)
-- **Celiac disease and gluten-free diet-related nutritional knowledge among medical students and internship doctors in Palestine: a cross-sectional training-needs assessment.**
-  BMC medical education, 2026-10-05 | article | affiliation africaine (détail non fourni)
-  Ikhzamia TI, HajMohammed I, Salahaldin MM et al. | score 6 | [DOI](https://doi.org/10.1186/s12909-026-10532-z)
-- **Dietary supplements in female soccer players: a scoping review of intervention and usage studies.**
-  Journal of the International Society of Sports Nutrition, 2026-12-30 | revue de littérature | affiliation africaine (détail non fourni)
-  Dergaa I, Ceylan Hİ, Stefanica V et al. | score 4 | [DOI](https://doi.org/10.1080/15502783.2026.2772161)
-- **Effect of Mycotoxins on Critical Periods of Brain Development.**
-  Toxins, 2026-11-28 | revue de littérature | affiliation africaine (détail non fourni)
-  Abia WA, Ngoungoure LVN, Nfombouot-Njitoyap HP | score 4 | [DOI](https://doi.org/10.3390/toxins18120515)
-- **Innovative approaches to food waste fermentation: turning waste into value at home and in industry.**
-  Biotechnology for biofuels and bioproducts, 2026-10-03 | revue de littérature | affiliation africaine (détail non fourni)
-  Awlqadr FH, Tahmouzi S, Meybodi NM et al. | score 4 | [DOI](https://doi.org/10.1186/s13068-026-02824-9)
-- **Maternal Dietary Quality During Pregnancy and Risk of Neurodevelopmental Disorders in Offspring: A Systematic Review and Meta-Analysis.**
-  The British journal of nutrition, 2026-12-23 | revue de littérature | affiliation africaine (détail non fourni)
-  Toyon T, Caroline A, Anaemene DI et al. | score 4 | [DOI](https://doi.org/10.1017/s0007114526109969)
-- **Post-Malaria Consequences at the Interface of Host and Family Genetics, Proteomics, Glucose-6-Phosphate Dehydrogenase Deficiency and Sickle Cell Anaemia: Implications of Glutathione, Vitamin C, Minerals, Iron and Folic Acid for Recovery.**
-  Research and reports in tropical medicine, 2026-12-16 | revue de littérature | affiliation africaine (détail non fourni)
-  Tshidino-Vukeya SC | score 4 | [DOI](https://doi.org/10.2147/rrtm.s659900)
-- **Trace Elements in Banana in Nigeria: Occurrence, Dietary Exposure and Health-Risk Assessment - A Scoping Review.**
-  Biological trace element research, 2026-12-21 | revue de littérature | affiliation africaine (détail non fourni)
-  Nabebe G, Ogamba EN, Alagoa KJ et al. | score 4 | [DOI](https://doi.org/10.1007/s12011-026-05438-2)
-- **"Mchango Is a Punishment From the Ancestors": Knowledge, Perception, and Practices of Infantile Colic Among Healthcare Providers and Breastfeeding Mothers in Northwestern Tanzania.**
-  International journal of pediatrics, 2026-12-23 | article | affiliation africaine (détail non fourni)
-  Method J, Fransisco F, Ndaki P et al. | score 3 | [DOI](https://doi.org/10.1155/ijpe/9681209)
-- **A Labelled Dataset of Healthy and Diseased Maize from Tanzania.**
-  Scientific data, 2026-09-17 | article | affiliation africaine (détail non fourni)
-  Mduma N, Laizer H | score 3 | [DOI](https://doi.org/10.1038/s41597-026-08200-4)
-- **Central Pontine Myelinolysis in a Patient Undergoing Isonatric Haemodialysis: The Potential Role of Metabolic and Nutritional Vulnerability.**
-  European journal of case reports in internal medicine, 2026-11-19 | article | affiliation africaine (détail non fourni)
-  Makembi Bunkete A, Diallo MM, Muamba Mutombo J et al. | score 3 | [DOI](https://doi.org/10.12890/2026_007628)
+- **Breaking the cycle of malnutrition and tuberculosis: a public health priority for Somalia.**
+  Frontiers in public health, 2026-12-10 | revue de littérature | affiliation africaine (détail non fourni)
+  Abdi IA, Iman MI, Ibrahim MA et al. | score 7 | [DOI](https://doi.org/10.3389/fpubh.2026.2029671)
+- **Anemia, Cereal-Based Dietary Patterns, and Antinutritional Factors Among School-Aged Children in Northern Ethiopia.**
+  Anemia, 2026-12-28 | article | affiliation africaine (détail non fourni)
+  Endale T, Alula GA | score 6 | [DOI](https://doi.org/10.1155/anem/9479750)
+- **Improvement of the Energy Density and Macronutrient Content of Ben-Saalga, a Co-Fermented Millet With Peanut, Using Selected Lactobacillus Starters.**
+  Food science & nutrition, 2026-12-29 | article | affiliation africaine (détail non fourni)
+  Traoré S, Bationo F, Kologo B et al. | score 6 | [DOI](https://doi.org/10.1002/fsn3.72739)
+- **Magnitude of tuberculosis and its associated factors among war affected under-five children with severe acute malnutrition in general hospitals of Tigray region, Ethiopia, 2021- 2024: Retrospective cross-sectional study.**
+  PloS one, 2026-12-28 | article | affiliation africaine (détail non fourni)
+  Asgedom SG, Getahun HF, Gebre TH et al. | score 6 | [DOI](https://doi.org/10.1371/journal.pone.0365006)
+- **Navigating nutrition knowledge and dietary decision-making among recreational athletes and coaches: Perspectives on protein, pork and dietary fats.**
+  South African journal of sports medicine, 2026-12-15 | article | affiliation africaine (détail non fourni)
+  Pujol-Busquets G, Heath K, Marashula L et al. | score 6 | [DOI](https://doi.org/10.17159/2078-516x/2026/v38i1a27257)
+- **School-based supplementation with iron and folic acid or multiple micronutrient tablets to address anaemia among adolescents in Burkina Faso and Zanzibar, Tanzania: a pooled analysis of two cluster-randomised trials.**
+  Journal of global health, 2026-12-30 | article | affiliation africaine (détail non fourni)
+  Scott VK, Partap U, Millogo O et al. | score 6 | [DOI](https://doi.org/10.7189/jogh.16.04305)
+- **Sociocultural and gender influences on nutrition- and anemia-related care among pregnant women in a pastoralist community in northern Tanzania: a qualitative study.**
+  Frontiers in global women's health, 2026-12-17 | article | affiliation africaine (détail non fourni)
+  Nyarubeli IP, Chacha W, Francisco M et al. | score 6 | [DOI](https://doi.org/10.3389/fgwh.2026.2040939)
+- **Adaptation of grain sorghum to combined water deficit, saline irrigation and nitrogen supply: implications for yield components and stover quality in Italy.**
+  Frontiers in plant science, 2026-12-11 | article | affiliation africaine (détail non fourni)
+  Pulvento C, Safeer S, Salgado P et al. | score 3 | [DOI](https://doi.org/10.3389/fpls.2026.2012501)
+- **Anemia Among Pregnant and Parturient Women in Majang Zone of Gambella Region, Southwest Ethiopia: A Cross-Sectional Study.**
+  Health science reports, 2026-12-29 | article | affiliation africaine (détail non fourni)
+  Alemayehu A, Zeynudin A, Beyene J et al. | score 3 | [DOI](https://doi.org/10.1002/hsr2.73716)
+- **Correction: Beyond survival: bridging nutrition care gaps in resource-limited pediatric intensive care units-challenges and practical solutions.**
+  Frontiers in pediatrics, 2026-12-10 | article | affiliation africaine (détail non fourni)
+  Gebremariam TG | score 3 | [DOI](https://doi.org/10.3389/fped.2026.2083588)
+- **Development and pilot study of an innovative nutrition governance index in Burkina Faso.**
+  Frontiers in nutrition, 2026-12-11 | article | affiliation africaine (détail non fourni)
+  Santi I, Ouedraogo O, Compaore EWR et al. | score 3 | [DOI](https://doi.org/10.3389/fnut.2026.1970656)
+- **Effect of Ag-CaO-Fe(2)O(3)-ZnO nanocomposite seed priming on the morpho-physiological parameters of maize seedlings under salinity stress.**
+  Plant physiology and biochemistry : PPB, 2026-12-29 | article | affiliation africaine (détail non fourni)
+  Daniel AI, Gara TY, Onogwu SU et al. | score 3 | [DOI](https://doi.org/10.1016/j.plaphy.2026.112133)
+- **Effect of Dietary Sake Lees on Growth, Plasma Metabolite Concentrations, and Fatty Acid Composition in Skeletal Muscle in Growing Young Goats.**
+  Animal science journal = Nihon chikusan Gakkaiho, 2027-01-01 | article | affiliation africaine (détail non fourni)
+  Zhao M, Hisadomi S, Amini NC et al. | score 3 | [DOI](https://doi.org/10.1111/asj.70276)
+- **Effectiveness of Nutricartes®, an innovative and easy-to-use tool, in preventing stunting in children under 2 years of age: a cluster randomized controlled trial protocol.**
+  Frontiers in nutrition, 2026-12-11 | article | affiliation africaine (détail non fourni)
+  Barennes H, Rugaza NS, Butare B et al. | score 3 | [DOI](https://doi.org/10.3389/fnut.2026.1928402)
+- **Effects of dietary Eucheuma denticulatum flour and aqueous extract on growth performance, feed efficiency, profitability, and meat quality in Ross 308 and Plymouth Rock chickens.**
+  Veterinary world, 2026-12-31 | article | affiliation africaine (détail non fourni)
+  Anjos FD, Changule AP, Timbe PP et al. | score 3 | [DOI](https://doi.org/10.14202/vetworld.2026.5631-5646)
 
-### 🧠 Sciences sociales & Psychologie — 15 affichés sur 35
+### 🧠 Sciences sociales & Psychologie — 15 affichés sur 28
 
-- **Impact of Intradialytic Exercise on the "Symptom Cluster" of Depression, Anxiety and Sleep Quality, and Secondary Metabolic Outcomes in Hemodialysis Patients: A randomized controlled trial.**
-  Journal of renal nutrition : the official journal of the Council on Renal Nutrition of the National Kidney Foundation, 2026-12-24 | revue de littérature | affiliation africaine (détail non fourni)
-  Elsayed MM, Hassan MM, Abou El Wafa HE et al. | score 7 | [DOI](https://doi.org/10.1053/j.jrn.2026.12.004)
-- **Intimate partner violence and symptoms of anxiety and depression among women in three sub-Saharan African countries: population-based analysis.**
-  BJPsych open, 2026-12-21 | article | affiliation africaine (détail non fourni)
-  Yisma E, Mare KU, Mahmood S et al. | score 6 | [DOI](https://doi.org/10.1192/bjo.2026.12157)
-- **Retraction Note: Emotional contagion, anxiety, and depression during COVID-19: a survey from Egypt.**
-  BMC public health, 2026-12-22 | article | affiliation africaine (détail non fourni)
-  Amer SA, Khan M, Ali LI et al. | score 6 | [DOI](https://doi.org/10.1186/s12889-026-31035-y)
-- **A Scoping Review of Integrated Facility-Based ART Adherence and Mental Health Interventions Among People Living with HIV in Sub-Saharan Africa.**
-  Tropical medicine and infectious disease, 2026-12-10 | revue de littérature | affiliation africaine (détail non fourni)
-  Managa FA, Randa MB, Oladimeji O | score 4 | [DOI](https://doi.org/10.3390/tropicalmed11120363)
-- **Drivers of Disease Emergence and Global Risk Mitigation in Shrimp Aquaculture: From Environmental to Governance Challenges.**
-  Veterinary medicine international, 2026-12-21 | revue de littérature | affiliation africaine (détail non fourni)
-  Terzungwe G, Ajiboye KJ, Akange ET et al. | score 4 | [DOI](https://doi.org/10.1155/vmi/4478731)
-- **Exercise intensity and brain health in youth: A multilevel framework from molecular signaling to brain structure and function, cognition, and mental health.**
-  Developmental cognitive neuroscience, 2026-12-16 | revue de littérature | affiliation africaine (détail non fourni)
-  Chaabene H, Alissa S, Habacha H et al. | score 4 | [DOI](https://doi.org/10.1016/j.dcn.2026.101878)
-- **An exploration of multilevel factors influencing the uptake of strengthened integrated depression care as part of routine primary health care services in KwaZulu-Natal, South Africa.**
-  International journal of mental health systems, 2026-10-05 | article | affiliation africaine (détail non fourni)
-  Selohilwe O, Kathree T, Bhana A et al. | score 3 | [DOI](https://doi.org/10.1186/s13033-026-00742-9)
-- **Bridging the Gap in Pre-Hospital Care: The Imperative for Mandatory Basic Life Support Training and Equipment for Public Transport Drivers in Rwanda.**
-  Rwanda journal of medicine and health sciences, 2026-11-30 | article | affiliation africaine (détail non fourni)
-  Turikumwe JD, Maniraho E, Uwineza DV et al. | score 3 | [DOI](https://doi.org/10.4314/rjmhs.v9i3.16)
-- **Diameter-Dependent Thermal and Thermoelectric Transport Properties of ZnO Nanowires: A Combined Molecular Dynamics and First-Principles Study.**
-  Nanomaterials (Basel, Switzerland), 2026-12-10 | article | affiliation africaine (détail non fourni)
-  Sanwogou Y, Hova H, Chihaia V et al. | score 3 | [DOI](https://doi.org/10.3390/nano16241633)
-- **Digital Stratification in Carceral Higher Education: Justice, Governance and the Limits of Open Distance e-Learning in South African Correctional Facilities.**
-  F1000Research, 2026-10-26 | article | affiliation africaine (détail non fourni)
-  Mkhabela DE | score 3 | [DOI](https://doi.org/10.12688/f1000research.179125.2)
-- **Early mental health gains in younger men enrolled in a digital prostate cancer survivorship program: Preliminary age subgroup results from an international phase 4 implementation trial.**
-  Canadian Urological Association journal = Journal de l'Association des urologues du Canada, 2026-12-14 | article | affiliation africaine (détail non fourni)
-  de Lima S, Smith NK, Ilie G et al. | score 3 | [DOI](https://doi.org/10.5489/cuaj.9797)
-- **Effects of a Maternal Peer Support Intervention and Primary Healthcare Provider Mentorship on Perinatal Depression in Rwanda: A Quasi-Experimental Design.**
-  Rwanda journal of medicine and health sciences, 2026-11-30 | article | affiliation africaine (détail non fourni)
-  Umuziga PM, Gishoma D, Hynie M et al. | score 3 | [DOI](https://doi.org/10.4314/rjmhs.v9i3.7)
-- **Effects of couples motivational interviewing with mobile breathalyzers on mental health among HIV-affected couples in South Africa: A pilot randomized study.**
-  SSM. Mental health, 2026-12-01 | article | affiliation africaine (détail non fourni)
-  Kiyingi J, Neilands TB, Starks TJ et al. | score 3 | [DOI](https://doi.org/10.1016/j.ssmmh.2026.100694)
-- **Exogenous skim milk hydrolysate enhances peptide production in Lactobacillus helveticus with coordinated changes in proteolysis, nitrogen transport, and redox-energy metabolism.**
-  Food research international (Ottawa, Ont.), 2027-01-30 | article | affiliation africaine (détail non fourni)
-  Hao J, Zhang S, Wu M et al. | score 3 | [DOI](https://doi.org/10.1016/j.foodres.2026.121307)
-- **Exploring the experiences of using ChatGPT for mental health support among informal caregivers of older adults with Parkinson's disease.**
-  Geriatric nursing (New York, N.Y.), 2026-12-22 | article | affiliation africaine (détail non fourni)
-  Elzeky MEH, Mahmoud AAM, Alanazi S et al. | score 3 | [DOI](https://doi.org/10.1016/j.gerinurse.2026.104532)
+- **Sobukwe's philosophy of human race, psychology of racial inferiority and the pursuit of mental health equity: a critical narrative review.**
+  Frontiers in psychiatry, 2026-12-10 | revue de littérature | affiliation africaine (détail non fourni)
+  Mphasha MH | score 7 | [DOI](https://doi.org/10.3389/fpsyt.2026.2028304)
+- **Dynamic EHR Rescue Surveillance for Gynecologic Oncology-Sepsis Deterioration: Ward Prediction, ICU Transport, and Learning Health System Safety Governance.**
+  AMIA ... Annual Symposium proceedings. AMIA Symposium, 2026-12-01 | article | affiliation africaine (détail non fourni)
+  Adetunji SA, Ekundayo O, Mensah A et al. | score 6 | [Page](https://pubmed.ncbi.nlm.nih.gov/43256367/)
+- **African return migrants in focus: a scoping review of return migration in Africa.**
+  Frontiers in sociology, 2026-12-11 | revue de littérature | affiliation africaine (détail non fourni)
+  Harerimana A, Mchunu G | score 4 | [DOI](https://doi.org/10.3389/fsoc.2026.1930154)
+- **Burden of Depression and Predictors Among Prison Inmates in Ethiopia: A Systematic Review and Meta-Analysis.**
+  Depression and anxiety, 2026-12-28 | revue de littérature | affiliation africaine (détail non fourni)
+  Gezie H, Tigabu D, Wondifraw EB et al. | score 4 | [DOI](https://doi.org/10.1155/da/2305107)
+- **Governance, liability, and community oversight for health AI in the Americas.**
+  Lancet regional health. Americas, 2026-11-20 | revue de littérature | affiliation africaine (détail non fourni)
+  Patel MS, Ranganathan S, Abulibdeh R et al. | score 4 | [DOI](https://doi.org/10.1016/j.lana.2026.101699)
+- **Psychiatry, pluralistic global mental health and the role of sub-Saharan Africa: a narrative review.**
+  Journal of global health, 2026-12-30 | revue de littérature | affiliation africaine (détail non fourni)
+  Rudan D, Tomlinson M, Tsai AC et al. | score 4 | [DOI](https://doi.org/10.7189/jogh.16.04290)
+- **Societal transition in sub-Saharan Africa and implications for mental health: a narrative review.**
+  Journal of global health, 2026-12-30 | revue de littérature | affiliation africaine (détail non fourni)
+  Rudan D, Tomlinson M, Tsai AC et al. | score 4 | [DOI](https://doi.org/10.7189/jogh.16.04289)
+- **Unlocking the potential of African orphan crops for genomic readiness, livelihoods and agroecological services: a structured review.**
+  Journal of advanced research, 2026-12-31 | revue de littérature | affiliation africaine (détail non fourni)
+  Fotsidie HG, Ayemele AG, Ngueuyim Nono JK et al. | score 4 | [DOI](https://doi.org/10.1016/j.jare.2026.12.025)
+- **"What's the essence of you being a woman?": Micropolitics of water struggles and the sociomaterial constructions of gender identities in northwestern Ghana.**
+  Social science & medicine (1982), 2026-12-23 | article | affiliation africaine (détail non fourni)
+  Jambadu L, Dery I, Naazie GK | score 3 | [DOI](https://doi.org/10.1016/j.socscimed.2026.120113)
+- **A brief psychological treatment delivered by lay teacher-counsellors for moderate-to-severe depressive symptoms among older adolescents in senior high schools in Ghana (Y-MIND): a feasibility cluster-randomized controlled trial.**
+  Frontiers in child and adolescent psychiatry, 2026-12-11 | article | affiliation africaine (détail non fourni)
+  Weobong B, Hodsoll J, Akanlu AG et al. | score 3 | [DOI](https://doi.org/10.3389/frcha.2026.1996535)
+- **A cross-dataset evaluation of gender, age, and regional disparities in automatic speech recognition for Luganda.**
+  Frontiers in artificial intelligence, 2026-12-17 | article | affiliation africaine (détail non fourni)
+  Nabende P, Kagumire S, Kantono C et al. | score 3 | [DOI](https://doi.org/10.3389/frai.2026.2030611)
+- **Anxiety and depressive symptoms among parents in pediatric oncology: a single-center cross-sectional study in Morocco.**
+  Frontiers in public health, 2026-12-15 | article | affiliation africaine (détail non fourni)
+  Nouira Y, Boutib A, Saad EM et al. | score 3 | [DOI](https://doi.org/10.3389/fpubh.2026.1949758)
+- **Artificial intelligence anxiety, moral sensitivity, and professional moral courage among nurses: a cross-sectional study.**
+  Frontiers in medicine, 2026-12-16 | article | affiliation africaine (détail non fourni)
+  Villareal S, Pasay An E, Maestrado R et al. | score 3 | [DOI](https://doi.org/10.3389/fmed.2026.2037539)
+- **Effects of Gentle Yoga on Psychological Distress, Exercise Maintenance Self-Efficacy, and Sleep in Older Adults After Cardiac Rehabilitation: A Pilot Randomized Controlled Trial.**
+  The Journal of cardiovascular nursing, 2026-12-28 | article | affiliation africaine (détail non fourni)
+  Cha G, Thapa A, Bechthold AC et al. | score 3 | [DOI](https://doi.org/10.1097/jcn.0000000000001406)
+- **Engineered biopolymer microcapsules as a pro-angiogenic mesenchymal stem cell delivery platform: enhanced endothelial migration and angiogenesis.**
+  International journal of pharmaceutics, 2026-12-30 | article | affiliation africaine (détail non fourni)
+  Makhlouf S, Abosalha A, Kassab A et al. | score 3 | [DOI](https://doi.org/10.1016/j.ijpharm.2026.127844)
 
 ### Top 0 hors domaines Mau Plan
 
@@ -208,114 +208,102 @@ _Aucun._
 
 ### 🌿 Environnement & Eau — 1 affichés sur 1
 
-- **Ambient air pollution, presentation acuity, and early mortality in pediatric patients treated for acute myeloid leukemia**
-  JNCI Cancer Spectrum, 2026-12-23 | article | auteurs : US
-  Alexis Chen Boulter, Quynh Long Khuong, Vicky W. Tam et al. | score 16 | [DOI](https://doi.org/10.1093/jncics/pkag150) | [PDF libre](https://academic.oup.com/jncics/advance-article-pdf/doi/10.1093/jncics/pkag150/75429767/pkag150.pdf)
-  > BACKGROUND: Children with acute myeloid leukemia (AML) experience substantial survival disparities by race/ethnicity and socioeconomic status. Acuity at presentation is a known mediator of early mortality and associated…
+- **Soil Erosion Evidence in Zimbabwe, 1971–2026: A Structured Synthesis of Historical Estimates, Land-Use Contrasts, and Uncertainty**
+  Journal of Water Engineering and Management, 2026-12-31 | article | auteurs : LK
+  Bezzel Chitsungo, Dennis Junior Choruma | score 6 | [DOI](https://doi.org/10.47884/jweam.v7i3pp76-92) | [PDF libre](https://jweam.in/index.php/jweam/article/download/143/114)
+  > Soil erosion threatens Zimbabwe's agricultural productivity, food security, and ecosystem services, yet no continuous national soil-loss monitoring series exists. This study uses a Multi-Source Evidence Synthesis (MSES)…
 
 ### 🩺 Santé au travail & santé des femmes — 3 affichés sur 3
 
-- **Developing culturally relevant narratives to promote resistance exercise among black breast cancer survivors: a sequential mixed methods approach**
-  Frontiers in Public Health, 2026-12-14 | article | auteurs : US
-  Hala I. Abbas, Dominique Kinnett-Hopkins, Ken Resnicow et al. | score 9 | [DOI](https://doi.org/10.3389/fpubh.2026.1962377) | [PDF libre](https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1962377/pdf)
-  > Introduction Resistance exercise improves the late and persistent symptoms of curative treatments for breast cancer, but Black breast cancer survivors (BCS) report the lowest adherence to guidelines (≥ 2 sessions/week).…
-- **Self-Reported Kidney Disease Diagnosis Among Adults in the United States With Diabetes or Hypertension and Laboratory Findings Suggestive of Chronic Kidney Disease: National Health and Nutrition Examination Survey (NHANES), August 2021-August 2023**
-  Cureus, 2026-12-15 | article | auteurs : CU, US
-  Osmany Reyes Luaces, Francisco J Santana Mercedes, Patricia M Canes-Napoles et al. | score 8 | [DOI](https://doi.org/10.7759/cureus.121228) | [PDF libre](https://www.cureus.com/articles/555409-self-reported-kidney-disease-diagnosis-among-adults-in-the-united-states-with-diabetes-or-hypertension-and-laboratory-findings-suggestive-of-chronic-kidney-disease-national-health-and-nutrition-examination-survey-nhanes-august-2021-august-2023.pdf)
-  > Introduction: Our primary objective was to estimate the proportion of US adults with diabetes or hypertension and laboratory findings suggestive of chronic kidney disease (CKD) who did not recall being told they had…
-- **Association of Race and Ethnicity With Anticoagulation Adherence and Stroke Outcomes in Atrial Fibrillation**
-  Circulation: Population Health and Outcomes, 2026-12-16 | article | auteurs : US
-  Utibe R. Essien, Li-Jung F. Liang, Jasmyn J Tang et al. | score 7 | [DOI](https://doi.org/10.1161/circoutcomes.126.012723)
-  > BACKGROUND: Atrial fibrillation is an arrhythmia associated with increased risk of stroke. Although anticoagulation is less frequently prescribed in minoritized individuals, how anticoagulant adherence varies across…
+- **Increasing engagement in patient-reported outcome measurement to improve breast cancer care using health information technology at five community cancer centres in the USA: protocol for a phased implementation study**
+  BMJ Open, 2026-12-14 | article | auteurs : CA, US
+  Manraj Nirmal Kaur, Karen M. Emmons, Chengbo Zeng et al. | score 9 | [DOI](https://doi.org/10.1136/bmjopen-2026-129393) | [PDF libre](https://bmjopen.bmj.com/content/bmjopen/16/12/e129393.full.pdf)
+  > BACKGROUND: Patient-reported outcomes (PROs) can improve symptom recognition, communication and quality-of-life outcomes in oncology. However, PRO participation is lower among historically underserved populations and…
+- **Emerging Reversal in Stroke Mortality Trends Among Patients with Cancer in the United States, 1999-2023**
+  QJM, 2026-12-28 | article | auteurs : CN, US
+  Shuaibo Wang, Boyuan Wen, Xu Ou‐Yang et al. | score 8 | [DOI](https://doi.org/10.1093/qjmed/hcag379) | [PDF libre](https://academic.oup.com/qjmed/advance-article-pdf/doi/10.1093/qjmed/hcag379/75476287/hcag379.pdf)
+  > BACKGROUND: Advances in oncology have improved survival, but cardiovascular comorbidities like stroke increasingly threaten long-term outcomes. Recent data suggests a potential stagnation in stroke mortality trends…
+- **Invisible Stakeholders in Menopause: A Mixed-Methods Systematic Review of Men's Knowledge, Attitudes, Support Behaviors, and Relationship Experiences During Women's Menopausal Transition in Sub-Saharan Africa**
+  Texila international journal of public health, 2026-12-24 | revue de littérature | 
+  auteurs non renseignés | score 6 | [DOI](https://doi.org/10.21522/tijph.2013.14.04.art029) | [PDF libre](https://portal.texilajournal.com/public-health/volume/14/issue/4/article-pdf/4740)
+  > Menopause is a significant life transition that affects women's physical, psychological, and social well-being. Although male partners often influence emotional support, healthcare-seeking behavior, and relationship…
 
-### 🌾 Alimentation & Sécurité — 1 affichés sur 1
+### 🌾 Alimentation & Sécurité — 2 affichés sur 2
 
-- **Context-Aware Hematological Intelligence: II. Disease-Mediated Remodeling of Anemia in Chronic Kidney Disease.**
-  medRxiv, 2026-12-17 | PREPRINT, non évalué | auteurs : IN
-  Aakash Adhya, Nilotpal Banerjee, Prathit Chatterjee | score 5 | [DOI](https://doi.org/10.64898/2026.12.16.26370632) | [PDF libre](https://www.medrxiv.org/content/medrxiv/early/2026/12/17/2026.12.16.26370632.full.pdf)
-  > Anemia and Chronic Kidney Disease (CKD) frequently coexist, but the extent to which their demographic patterns, predictive determinants and associated biomarker relationships vary across kidney function categories…
+- **Declining Adherence to Dietary Approaches to Stop Hypertension (DASH) Diet Among US Adults with Self-Reported Hypertension: NHANES 2003-2023**
+  medRxiv, 2026-12-30 | PREPRINT, non évalué | auteurs : US
+  Vijaya Parameswaran, Anjali Phalke, Christopher D. Gardner et al. | score 9 | [DOI](https://doi.org/10.64898/2026.12.30.26371738) | [PDF libre](https://www.medrxiv.org/content/medrxiv/early/2026/12/30/2026.12.30.26371738.full.pdf)
+  > We examined trends in Dietary Approaches to Stop Hypertension (DASH) diet adherence among 16,038 US adults with self-reported hypertension using National Health and Nutrition Examination Survey (NHANES) data from…
+- **Racial and Territorial Inequalities in Food Insecurity in One of the Largest Metropolises in Latin America: Rio de Janeiro, Brazil, 2023-2024.**
+  PubMed, 2027-01-01 | article | auteurs : BR
+  João Henrique Rabelo Câmara, Paulo César Pereira de Castro, Gleiciane Bueno da Silva Luiz et al. | score 4 | [Page](https://pubmed.ncbi.nlm.nih.gov/42492040)
+  > Objectives. To assess racial and territorial inequalities in food insecurity at the municipal level in Rio de Janeiro, Brazil, examining whether disparities persist across income strata and territories. Methods. We…
 
-### 🧠 Sciences sociales & Psychologie — 9 affichés sur 9
+### 🧠 Sciences sociales & Psychologie — 5 affichés sur 5
 
-- **Associations of Pandemic-era Direct, Vicarious, and Online Racial Discrimination with Depressive and Anxiety Symptoms Among Black U.S. Adults: A Cross-sectional Survey**
-  Journal of Racial and Ethnic Health Disparities, 2026-12-17 | article | auteurs : US
-  Harvey L. Nicholson, Nari Yoo, Sumie Okazaki et al. | score 10 | [DOI](https://doi.org/10.1007/s40615-026-03338-8) | [PDF libre](https://link.springer.com/content/pdf/10.1007/s40615-026-03338-8.pdf)
-  > Racial discrimination that Black Americans reported during the COVID-19 pandemic overlapped with pandemic-specific stigma and with the anti-Black violence and protests of 2020, and its association with specific mental…
-- **Optimism for Optimal Health: A Coping Resource for Psychological Distress Among Black Americans**
-  Society and Mental Health, 2026-12-12 | article | auteurs : US
-  Leona M. Ofei, Christy L. Erving, Kyla B. Sonnier et al. | score 10 | [DOI](https://doi.org/10.1177/21568693261507682)
-  > Black Americans face a high burden of psychological distress, and prior research highlights the importance of psychosocial resources in mitigating its impact. However, relatively few studies have examined optimism's…
-- **Promoting the Mental Health of Black Children in Alberta: Protocol for Participatory Action Research**
-  JMIR Research Protocols, 2026-12-17 | article | auteurs : CA
-  Bukola Oladunni Salami, Olutobi Akingbade, Mary Olukotun et al. | score 9 | [DOI](https://doi.org/10.2196/94318)
-  > Background: Black children in Canada are disproportionately affected by poor mental health outcomes. However, limited research specifically addresses their mental health, despite this population being one of the…
-- **Racial Discrimination and Type 2 Diabetes Self-Management Among Black Adults: The Roles of Gender and Aging**
-  Journal of Racial and Ethnic Health Disparities, 2026-12-16 | article | auteurs : US
-  Alana M. Ewen, Jaclynn Hawkins, Craig Scott Fryer | score 9 | [DOI](https://doi.org/10.1007/s40615-026-03336-w)
-  > INTRODUCTION: In the United States, Black adults have a high incidence of type 2 diabetes (T2D) and T2D-related mortality rates. T2D risk factors include chronic stress; physical inactivity; obesity or overweight;…
-- **Beyond Hugs and Kisses: A New Look at Affectionate Touch in Same-Gender Friendships**
-  Social Psychological and Personality Science, 2026-12-24 | article | auteurs : US
-  Zoe Hansen, Brett Murphy, Sara B. Algoe | score 8 | [DOI](https://doi.org/10.1177/19485506261510415)
-  > Touch is a promising yet understudied mechanism for friendship bonding. Our aim was to systematically characterize touch patterns among same-gender friends. Addressing prior potential measurement bias, we assessed a…
-- **Mental Health Service Use in Young People with Co-Occurring Major Depressive Episode and Substance Use Disorder: Nursing Implications From the 2022 NSDUH**
-  Journal of the American Psychiatric Nurses Association, 2026-12-20 | article | auteurs : US
-  Louise Aurelien Buie, Andre Antonio Alexander Williams, Cassandre V. Horne | score 8 | [DOI](https://doi.org/10.1177/10783903261516789) | [PDF libre](https://journals.sagepub.com/doi/pdf/10.1177/10783903261516789?download=true)
-  > BACKGROUND: Co-occurring major depressive episode (MDE) and substance use disorder (SUD) in young people (ages 12-25) is a public health crisis marked by suicide risk and systemic barriers to care. AIMS: This study…
-- **Using critical poetic inquiry to conceptualize and illustrate the influence of cultural mistrust on Black Americans’ mental health behaviors**
-  Qualitative Research in Psychology, 2026-12-15 | article | auteurs : US
-  Rayven L. Peterson, Aaron Akidil, Jayla Watkins et al. | score 7 | [DOI](https://doi.org/10.1080/14780887.2026.2771186)
-  > Critical poetic inquiry is an emerging arts-based research approach that amplifies marginalized voices and highlights the complexity of research participants. It merges science and art as a means to generate knowledge…
-- **Should We Target Education or Income for Promotion of Population Health? A Comparison of Depression and Cardiometabolic Disease**
-  Research Square, 2026-12-14 | PREPRINT, non évalué | auteurs : US
-  Shervin Assari, Babak Najand | score 5 | [DOI](https://doi.org/10.21203/rs.3.rs-12051015/v1) | [PDF libre](https://www.researchsquare.com/article/rs-12051015/v1.pdf)
-  > Background Income and education are modifiable social determinants, but education takes longer to modify. Both are proposed as targets for the promotion of population health, yet their utility is rarely compared. Which…
-- **Social and Psychological Determinants of Cigarette Smoking and Cessation Among Non-Hispanic Black Adults: Protocol for an Intersectional Mixed-Methods Study (Preprint)**
-  revue non renseignée, 2026-12-22 | PREPRINT, non évalué | 
-  Obi Onyegesi, Gleneara E. Bates-Pappas, Fiona N. Conway et al. | score 4 | [DOI](https://doi.org/10.2196/preprints.120293)
-  > BACKGROUND Social determinants of health and related psychological factors may shape differences in cigarette smoking and cessation among Black adults. However, aggregate population comparisons and single-axis analyses…
+- **Political Reactions to Gender Inequality Within the HIV/AIDS Epidemic: A Close Reading of Four Southern African Novels**
+  Acta Neophilologica, 2026-12-14 | article | 
+  Polona Zajec | score 9 | [DOI](https://doi.org/10.4312/an.59.1-2.21-33)
+  > Globally, from the adult population, there are 2.4 million more women infected with HIV than men, a statistic for which there is no medical reason. Southern Africa is the most affected region in the world. This article…
+- **Managerial Autonomy, Board Governance and Organizational Performance in Zimbabwe's Manufacturing Parastatals: The Conditioning Roles of Institutional Oversight and International Acceptance**
+  International Journal For Multidisciplinary Research, 2026-12-18 | article | auteurs : US
+  Luta Arifonzo | score 8 | [DOI](https://doi.org/10.36948/ijfmr.2026.v08i06.94513) | [PDF libre](https://www.ijfmr.com/papers/2026/6/94513.pdf)
+  > Zimbabwe has tried to reform its state manufacturers for more than thirty years, and most of those attempts have stalled or been reversed. This paper tests a model in which managerial autonomy or privatization shapes…
+- **Reclaiming Women's Identity: A Feminist Exploration of Resistance in Willa Cather’s O Pioneers!**
+  ILN Journal: Indian Literary Narratives, 2026-12-30 | article | 
+  Kalanithi S.A | score 6 | [DOI](https://doi.org/10.70396/ilnjournal.v3n4.a.25) | [PDF libre](https://online.ilnjournal.com/index.php/iln/article/download/v3n4.a.25/kalanithi)
+  > Immigrant women writers have contributed greatly to the emergence of immigrant literature by giving voice to the oppressed, the discriminated-against, the poor, and the marginalised through stories of social injustice,…
+- **Delegating Money to Machines: How Small-Business Owners in Pakistan Set and Revise the Limits of Autonomous Financial Agents: A Qualitative Study**
+  Journal of Business Insight and Innovation, 2026-12-26 | article | auteurs : PK
+  Humayoon Khan Yousafzai, Abdul Wadood | score 5 | [DOI](https://doi.org/10.63544/jbii.v5i12.339) | [PDF libre](https://insightfuljournals.com/index.php/JBII/article/download/339/552)
+  > Autonomous AI financial agents are moving from advisory tools to systems that pay suppliers, release funds, and revise payment terms on behalf of small business owners. This study examines how owners in Pakistan…
+- **Readiness for AI Governance in Diagnostic Imaging: A Comparative Multi-Country Case Study of African Frameworks and International Standards**
+  Preprints.org, 2026-12-18 | PREPRINT, non évalué | 
+  Albert Dayor Piersson, Messay Gebrekidan, Stefan Kafwimbi et al. | score 5 | [DOI](https://doi.org/10.20944/preprints202612.2071.v1)
+  > The rapid integration of Artificial Intelligence (AI) into diagnostic imaging presents significant opportunities for improving accuracy, efficiency, and access to care. However, its safe, ethical, and equitable…
 
 ### Top 10 hors domaines Mau Plan
 
-- **Generalized prejudice in Brazil: specific components and general components**
-  Revista de Psicología, 2026-12-11 | article | auteurs : BR
-  Marcus Eugênio de Oliveira Lima, Ana Beatriz dos Anjos Silva, Kaline da Silva Lima | score 6 | [DOI](https://doi.org/10.18800/psico.202701.020) | [PDF libre](https://revistas.pucp.edu.pe/index.php/psicologia/article/download/33774/29867)
-  > With the aim of analyzing generalized prejudice (GP) towards six minority groups in Brazil (LGBT, women, black people, overweight people, people with disabilities and older people), a study was conducted with 305 people…
-- **Crowned with Confidence: Racial Discrimination, Perceptions of Racial Socialization, and Racial Destigmatization Among Black Adolescent Girls**
-  Adolescents, 2026-12-11 | article | auteurs : US
-  Sheretta T. Butler‐Barnes, Marketa Burnett, Aryen Thomas et al. | score 6 | [DOI](https://doi.org/10.3390/adolescents6060108) | [PDF libre](https://www.mdpi.com/2673-7051/6/6/108/pdf)
-  > Racial stigma reflects internalized beliefs about Black people that can shape identity development and psychological wellbeing. Research on how racial discrimination relates to Black girls’ racial destigmatization…
-- **Hospital Racial Composition and Medicaid-Covered Childbirth Expenditures**
-  JAMA Health Forum, 2026-12-18 | article | auteurs : US
-  Hiluf Ebuy Abraha, Chen Zhang, Nansi S. Boghossian et al. | score 6 | [DOI](https://doi.org/10.1001/jamahealthforum.2026.4733) | [PDF libre](https://jamanetwork.com/journals/jama-health-forum/articlepdf/2857872/abraha_2026_oi_260085_1796330020.87487.pdf)
-  > Importance: Medicaid finances 41% of US births. Hospitals that serve a higher proportion of Black patients face structural disadvantages and higher rates of severe maternal morbidity and mortality. However, little is…
-- **A Black feminist theory of state desistance from gun violence**
-  Frontiers in Public Health, 2026-12-14 | article | auteurs : US
-  Erin Michelle Turner Kerrison | score 6 | [DOI](https://doi.org/10.3389/fpubh.2026.1888019) | [PDF libre](https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1888019/pdf)
-  > Desistance research keeps asking what is wrong with Black people. Public health and legal scholarship both need a better question, one that looks for the desistance that would save the most lives. A Black feminist…
-- **Black Enough?: A Critical Self-dialogue on a Mixed-race Applicant’s Black Scholars Initiative Scholarship**
-  Canadian Journal of Higher Education, 2026-12-21 | article | auteurs : CA
-  Catie Sahadath | score 6 | [DOI](https://doi.org/10.47678/cjhe.v56i4.191450) | [PDF libre](https://cjhe-rces.ca/index.php/cjhe/article/download/191450/186993)
-  > In Canada, the three federal granting agencies administer the Canada Graduate Research Scholarship program for master’s and doctoral students. As part of this program, the Black scholars initiative allocates additional…
-- **“Authentic to Who I Am”: Lessons Learned on Using Collaborative and Communal Methodology in Qualitative Research**
-  The Qualitative Report, 2026-12-17 | article | auteurs : US
-  Patrice E. Greene, Jia Zheng | score 6 | [DOI](https://doi.org/10.46743/1052-0147.7604) | [PDF libre](https://nsuworks.nova.edu/cgi/viewcontent.cgi?article=7604&context=tqr)
-  > As Women of Color (WOC) researchers (Black American and Asian International), we have been deeply impacted by the COVID-19 global pandemic and racial injustices. These societal contexts, along with our identities and…
-- **Legitimação da Discriminação no contexto brasileiro: Novas Evidências sobre o papel de Percepções de Justiça**
-  Revista de Psicología, 2026-12-11 | article | auteurs : BR, PT
-  Aline Venceslau Vieira de Lima, Cicero Roberto Pereira, Camila Nascimento Oliveira et al. | score 6 | [DOI](https://doi.org/10.18800/psico.202701.021) | [PDF libre](https://revistas.pucp.edu.pe/index.php/psicologia/article/download/34937/29868)
-  > Discrimination against ethno-racial groups persists even in contexts in which egalitarian norms condemn explicit manifestations of prejudice, suggesting the operation of psychological mechanisms of legitimization. Based…
-- **Racial and Ethnic Disparities in Clinical Outcomes After Mitral Transcatheter Edge‐to‐Edge Repair: Analysis of the Transcatheter Valve Therapy Registry**
-  Journal of the American Heart Association, 2026-12-16 | article | auteurs : US
-  Riyad Yazan Kherallah, Lorraine Mascarenhas, John M. Suffredini et al. | score 6 | [DOI](https://doi.org/10.1161/jaha.125.047011) | [PDF libre](https://www.ahajournals.org/doi/pdf/10.1161/JAHA.125.047011?download=true)
-  > BACKGROUND: As use of mitral transcatheter edge-to-edge repair (M-TEER) increases, it is important to understand its utilization and outcomes among racial and ethnic subgroups. METHODS: Patients who were part of the…
-- **Mortality trends and demographic and geographic disparities in deaths with chronic kidney disease as the underlying cause and co-recorded heart failure in the United States, 1999–2024: a nationwide analysis using CDC WONDER**
-  BMC Nephrology, 2026-12-15 | article | auteurs : CN
-  Diandian Chen, Niansong Wang | score 6 | [DOI](https://doi.org/10.1186/s12882-026-05548-y)
-  > To examine trends and demographic and geographic disparities in deaths with chronic kidney disease (CKD) as the underlying cause and co-recorded heart failure (HF) in the United States, 1999–2024. Using the Centers for…
-- **Incidence and Mortality Trends of Human Papillomavirus–Associated Cancers in Los Angeles County**
-  JAMA Network Open, 2026-12-18 | article | auteurs : US
-  Jennifer Tsui, Junrui Lyu, Kai‐Ya Tsai et al. | score 6 | [DOI](https://doi.org/10.1001/jamanetworkopen.2026.49832) | [PDF libre](https://jamanetwork.com/journals/jamanetworkopen/articlepdf/2858244/tsui_2026_oi_261316_1796934096.92892.pdf)
-  > Importance: Trends in human papillomavirus (HPV)-associated cancers in the US vary, with rates of cervical cancer declining among females and oropharyngeal cancer increasing among males. Disparities persist across…
+- **Recess Denied: Race, Place, and Black Children’s Access to a Developmental Resource**
+  Socius: Sociological Research for a Dynamic World, 2026-12-14 | article | auteurs : US
+  Calvin Rashaud Zimmermann | score 6 | [DOI](https://doi.org/10.1177/23780231261507926)
+  > Recess is widely recognized as vital for children’s development, yet access to this resource is not equitably distributed. Using nationally representative data from the Early Childhood Longitudinal Study, Kindergarten…
+- **Racial, socioeconomic, and care-setting disparities in hospital-acquired pressure injuries and falls: A retrospective cohort study of hospitals in the United States, 2019–2022**
+  Preventive Medicine Reports, 2026-12-11 | article | auteurs : US
+  Tehreem Rehman, Matthew Miller, Ernie Shippey et al. | score 6 | [DOI](https://doi.org/10.1016/j.pmedr.2026.103781)
+  > Objective: Pressure injuries and falls have rarely been examined together or within hospitals. We examined racial, socioeconomic, and care-setting disparities in both, including during COVID-19 surges. Methods:…
+- **Racial and Ethnic Differences and Correlates of Hookah Smoking Among U.S. Adults: Findings From Wave 7 of the PATH Study**
+  Tobacco Use Insights, 2026-12-23 | article | auteurs : US
+  Steven Alec Barrientos, Caroline Oates Cobb, Mary Rezk‐Hanna et al. | score 6 | [DOI](https://doi.org/10.1177/1179173x261514835)
+  > Background Hookah smoking varies across racial and ethnic groups, but nationally representative evidence on whether its correlates differ across lifetime and recent use remains limited. Objectives To examine racial and…
+- **Demographics and regional trends of amyloidosis-related mortality in the United States from 1999 to 2021**
+  Global Cardiology, 2026-12-28 | article | auteurs : PK, US
+  Ishaque Hameed, Neha Saleem Paryani, Zahra Quettawala Mufaddal et al. | score 6 | [DOI](https://doi.org/10.4081/cardio.2026.124) | [PDF libre](https://www.globalcardiology.info/site/article/download/124/287)
+  > Amyloidosis is an emerging health concern with significant disparities in demographic subsets that may exist. In this study, we assessed trends in mortality related to amyloidosis among adults ≥ 25 years of age in the…
+- **Trends and Disparities in Hypercholesterolemia‐Related Mortality Among Adults in the United States, 1999–2024: A Retrospective Cross‐Sectional Study**
+  Health Science Reports, 2026-12-17 | article | auteurs : PK, YE
+  Syed Tawassul Hassan, Naveed Ahmad, Kamran Shahid et al. | score 6 | [DOI](https://doi.org/10.1002/hsr2.73678) | [PDF libre](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/hsr2.73678)
+  > Background and Aims: Hypercholesterolemia is a major modifiable risk factor for atherosclerotic cardiovascular disease, yet long-term national mortality patterns are poorly described. We assessed trends and disparities…
+- **Mortality Trends in Ischemic Heart Disease With Metabolic Syndrome and Sleep Apnea: A CDC Analysis**
+  Clinical Cardiology, 2026-12-15 | article | auteurs : BD, PK, US
+  Shanzay Akhtar, Areesha Hafeez, Mobeen Abid et al. | score 6 | [DOI](https://doi.org/10.1002/clc.70559) | [PDF libre](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/clc.70559)
+  > BACKGROUND: Ischemic heart disease (IHD) remains a major cause of death in the United States, with Metabolic Syndrome (MetS) and sleep apnea as key contributors. These conditions are interlinked, with central obesity…
+- **Implementing a physician-facing genetics referral alert to triage patients at risk for hereditary breast and ovarian cancer to genetic testing**
+  Frontiers in Medicine, 2026-12-28 | article | auteurs : US
+  Cabell Jonas, Christina Boyd, Seohyun Kim et al. | score 6 | [DOI](https://doi.org/10.3389/fmed.2026.2031870) | [PDF libre](https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.2031870/pdf)
+  > Background Precision medicine aims to identify individuals with inherited pathogenic variants and, through genetics-informed care, to support cancer prevention or early detection. We evaluated an electronic health…
+- **Body Roundness Index, a Nonlinear Transformation of Waist‐To‐Height Ratio, and Cardiometabolic Risk in Adults With Obesity: Insights From the PROPEL Cluster‐Randomized Controlled Trial**
+  Obesity Science & Practice, 2026-12-19 | article | auteurs : US
+  Samantha F. Kennedy, Hanim Ecem Diktas, Peter Todd Katzmarzyk et al. | score 6 | [DOI](https://doi.org/10.1002/osp4.70223) | [PDF libre](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/osp4.70223)
+  > Background: Traditional anthropometric indices are widely used, but their limitations have prompted interest in complementary measures. Body Roundness Index (BRI), derived from waist circumference, reflects body shape…
+- **COVID-19 vaccination uptake in Brazil: a nationwide population-based study**
+  Journal of Global Health, 2026-12-30 | article | auteurs : BR, US
+  Guilherme Silva Julian, Júlia Spinardi, Harryson Wings Godoy dos Santos et al. | score 6 | [DOI](https://doi.org/10.7189/jogh.16.04416) | [PDF libre](https://jogh.org/wp-content/uploads/2026/12/jogh-16-04416n.pdf)
+  > Background: Brazil implemented one of the largest COVID-19 vaccination campaigns worldwide through its long-standing National Immunization Program. However, while previous studies have documented inequalities in…
+- **ACCOUNTING FOR SWEET POTATO PRODUCTION TRENDS IN ZIMBABWE FROM 2000 TO 2023**
+  Applied Studies in Agribusiness and Commerce, 2026-12-14 | article | 
+  Memory Mandaza | score 6 | [DOI](https://doi.org/10.19041/apstract/2026/2/9)
+  > FOOD SECURITY ENCOMPASSES AVAILABILITY, ACCESS AND STABILITY. IN SUBSAHARAN AFRICA SWEET POTATO REMAIN UNDER PRIORITISED DESPITE ITS POTENTIAL. IN ZIMBABWE HOWEVER, GOVERNMENT SUPPORT AND PARTNERSHIPS ARE INCREASINGLY…
 
 ---
 Liste complète : fichier veille.csv du même dossier. Les preprints ne sont pas évalués par les pairs.
